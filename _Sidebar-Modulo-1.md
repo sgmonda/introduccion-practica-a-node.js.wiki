@@ -8,7 +8,6 @@ Módulo 1
     - [Generadores]()
     - [Promesas]()
 * [Programación asíncrona](programacion-asincrona)
-
   - [Continuaciones]()
   - [Eventos]()
   - [Generadores]()
