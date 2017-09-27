@@ -3,10 +3,10 @@ Módulo 1
 * [Introducción a Node.js](introduccion-a-nodejs)
 * [Programación secuencial](programacion-secuencial)
 * [Programación asíncrona](programacion-asincrona)
- - [Continuaciones/callbacks]()
+ - [Continuaciones]()
  - [Eventos]()
  - [Generadores]()
- - [Promesas]
+ - [Promesas]()
 
 Módulo 2
 
