@@ -1,4 +1,4 @@
-Módulo 1
+Módulo 1 - Primer contacto
 
 * `1.1` [Introducción a Node.js](introduccion-a-nodejs)
 * `1.2` [Programación secuencial](programacion-secuencial)
@@ -8,7 +8,7 @@ Módulo 1
     - `1.3.3` [Generadores]()
     - `1.3.4` [Promesas]()
 
-Módulo 2
+Módulo 2 - Redes y bases de datos
 
 * [Redes en Node.js: `http` y `net`](redes)
 * [Tema 2.1](tema1.1)
