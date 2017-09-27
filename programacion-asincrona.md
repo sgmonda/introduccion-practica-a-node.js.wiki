@@ -1,0 +1,4 @@
+- continuaciones
+- eventos
+- generadores
+- promesas
