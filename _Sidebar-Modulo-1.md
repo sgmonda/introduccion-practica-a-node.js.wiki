@@ -1,13 +1,13 @@
 Módulo 1
 
-* [Introducción a Node.js](introduccion-a-nodejs)
-* [Programación secuencial](programacion-secuencial)
-* [Programación asíncrona](programacion-asincrona)
+1. [Introducción a Node.js](introduccion-a-nodejs)
+2. [Programación secuencial](programacion-secuencial)
+3. [Programación asíncrona](programacion-asincrona)
     - [Continuaciones]()
     - [Eventos]()
     - [Generadores]()
     - [Promesas]()
-* [Programación asíncrona](programacion-asincrona)
+4. [Programación asíncrona](programacion-asincrona)
   - [Continuaciones]()
   - [Eventos]()
   - [Generadores]()
