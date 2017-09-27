@@ -8,10 +8,10 @@ Módulo 1
     - [Generadores]()
     - [Promesas]()
 4. [Programación asíncrona](programacion-asincrona)
-  - [Continuaciones]()
-  - [Eventos]()
-  - [Generadores]()
-  - [Promesas]()
+   - [Continuaciones]()
+   - [Eventos]()
+   - [Generadores]()
+   - [Promesas]()
 
 Módulo 2
 
