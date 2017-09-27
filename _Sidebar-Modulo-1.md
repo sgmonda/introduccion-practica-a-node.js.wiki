@@ -1,8 +1,8 @@
 Módulo 1
 
-* [Introducción](introduccion-a-nodejs)
+* [Introducción a Node.js](introduccion-a-nodejs)
 * [Programación secuencial](programacion-secuencial)
-* [Programación asíncrona](programacion-asincrona)
+* [Programación asíncrona: continuaciones, eventos, generadores y promesas](programacion-asincrona)
 * [Módulo `http`](modulo-http)
 
 Módulo 2
