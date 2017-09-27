@@ -2,12 +2,15 @@ Módulo 1
 
 * [Introducción a Node.js](introduccion-a-nodejs)
 * [Programación secuencial](programacion-secuencial)
-* [Programación asíncrona: continuaciones, eventos, generadores y promesas](programacion-asincrona)
-* [Módulo `http`](modulo-http)
+* [Programación asíncrona](programacion-asincrona)
+ - [Continuaciones/callbacks]()
+ - [Eventos]()
+ - [Generadores]()
+ - [Promesas]
 
 Módulo 2
 
-* [Módulo `net`](modulo-net)
+* [Redes en Node.js: `http` y `net`](redes)
 * [Tema 2.1](tema1.1)
 * [Tema 2.1](tema1.1)
 * [Tema 2.1](tema1.1)
