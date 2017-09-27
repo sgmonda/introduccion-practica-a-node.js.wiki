@@ -1,12 +1,12 @@
 Módulo 1
 
-* `1` [Introducción a Node.js](introduccion-a-nodejs)
-* `2` [Programación secuencial](programacion-secuencial)
-* `3` [Programación asíncrona](programacion-asincrona)
-    - `3.1` [Continuaciones]()
-    - `3.2` [Eventos]()
-    - `3.3` [Generadores]()
-    - `3.4` [Promesas]()
+* `1.1` [Introducción a Node.js](introduccion-a-nodejs)
+* `1.2` [Programación secuencial](programacion-secuencial)
+* `1.3` [Programación asíncrona](programacion-asincrona)
+    - `1.3.1` [Continuaciones]()
+    - `1.3.2` [Eventos]()
+    - `1.3.3` [Generadores]()
+    - `1.3.4` [Promesas]()
 
 Módulo 2
 
