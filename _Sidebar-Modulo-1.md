@@ -7,6 +7,11 @@ Módulo 1
     - [Eventos]()
     - [Generadores]()
     - [Promesas]()
+* [Programación asíncrona](programacion-asincrona)
+   - [Continuaciones]()
+   - [Eventos]()
+   - [Generadores]()
+   - [Promesas]()
 
 Módulo 2
 
