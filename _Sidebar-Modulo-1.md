@@ -1,6 +1,6 @@
 **Módulo 1**: Introducción
 
-* `1.1` [Javascript en Node.js](introduccion-a-nodejs)
+* `1.1` [Javascript & Node.js](introduccion-a-nodejs)
 * `1.2` [Programación secuencial](programacion-secuencial)
 * `1.3` [Programación asíncrona](programacion-asincrona)
     - `1.3.1` [Continuaciones]()
@@ -10,9 +10,9 @@
 
 **Módulo 2**: Redes y bases de datos
 
-* [Redes en Node.js: `http` y `net`](redes)
-* [Bases de datos SQL](tema1.1)
-* [Bases de datos NoSQL](tema1.1)
+* `2.1` [Redes en Node.js: `http` y `net`](redes)
+* `2.2` [Bases de datos SQL]()
+* `2.3` [Bases de datos NoSQL]()
 * [Tema 2.1](tema1.1)
 * [Tema 2.1](tema1.1)
 
