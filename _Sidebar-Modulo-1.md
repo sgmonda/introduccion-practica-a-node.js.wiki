@@ -15,7 +15,7 @@
     - `2.1.2` [`fs`]()
     - `2.1.3` [`zlib`]()
     - `2.1.4` [`cluster`]()
-* `2.2` [Módulos de terceros: NPM]()
+* `2.2` [Node Package Manager]()
     - `2.2.1` [`package.json`]()
     - `2.2.2` [Publica tu módulo]()
 * `2.3` [Bases de datos]()
