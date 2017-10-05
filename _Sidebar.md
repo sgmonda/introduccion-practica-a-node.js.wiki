@@ -29,7 +29,7 @@
     - `3.2.1` [Multi-page application]()
     - `3.2.2` [Single-page application]()
 
-**Módulo 4**: Debug & Testing
+**Módulo 4**: Debug, Testing & Bonus
 
 * `4.1` [Debug con Google Chrome]()
 * `4.2` [Testing]()
