@@ -1,1 +1,0 @@
-Aquí hay que explicar Javascript
