@@ -1,6 +1,6 @@
 **Módulo 1**: Introducción
 
-* `1.1` [Javascript & Node.js](introduccion-a-nodejs)
+* `1.1` [Javascript & Node.js](Javascript-&-Node.js)
 * `1.2` [Programación síncrona](programacion-secuencial)
 * `1.3` [Programación asíncrona](programacion-asincrona)
     - `1.3.1` [Continuaciones]()
